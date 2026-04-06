@@ -1,0 +1,5 @@
+# Testing dependencies for RotatePDF
+pytest>=7.0.0
+pytest-mock>=3.10.0
+pytest-cov>=4.0.0
+<parameter name="filePath">c:\Users\Thoma\Documents\Python Scripts\RotatePDF\requirements-test.txt
